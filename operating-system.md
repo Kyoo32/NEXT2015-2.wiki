@@ -92,7 +92,7 @@ if there are various users who will execute a program, os will be more important
 
 ### structure, execution ,and syscall
 
-[Operating system concepts 8th edition]
+Operating system concepts 8th edition
 (structure)
 One of the most important aspects of operating system is the ability to multiprogram. A common approach to a modern os is to partition the task into small components rather than have one monolithic system. Each of these modules should be a well-defined portion of the system, with carefully defined inputs, outputs, and functions.
 
