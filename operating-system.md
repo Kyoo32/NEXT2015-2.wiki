@@ -80,4 +80,40 @@ man : manual of sth
  프로그램 실행은 프로그램이 여러 시스템 자원을 쓰며 이루어진다. 대표적으로 cpu와 메모리를 사용한다.  메모리를 낮은 주소 순으로 코드영역, 데이터영역, 힙영역, 스택영역으로 나뉜다. 여러프로세스가 메모리를 목적과 의도에 맞게 골라 쓴다. 이때 가상메모리 기법을 사용하면, 모든 프로세스 각각은 메모리 전부를 쓴다고 착각한다.
  프로그램 컴파일과 실행 과정 중에서, vi editor는 실행될 프로그램 코드를 작성하는 역할을 하고, gcc compiler는 작성된 코드를 컴파일한다. Make build도구는 링킹을 한다. 컴파일 후 오류가 있다면, gdb debugger로 수정을 한다.
 
+### what is os?
 
+In computer structure, there are hardware and programs. To execute programs, the same parts in hardware are used. What is the same parts is implemented as software, Operating System. 
+
+Hw gives programs resource. Applications as programs is the way these resources are used. 
+
+The objectives of os is to give a user the ease of use and resource utilisation(hw optimise) and to work as resource allocator.
+
+if there are various users who will execute a program, os will be more important 
+
+### structure, execution ,and syscall
+
+[Operating system concepts 8th edition]
+(structure)
+One of the most important aspects of operating system is the ability to multiprogram. A common approach to a modern os is to partition the task into small components rather than have one monolithic system. Each of these modules should be a well-defined portion of the system, with carefully defined inputs, outputs, and functions.
+
+At  first,  os structure is simple. This monolithic structure was difficult to implement and maintain. With proper hardware support, os can be broken into pieces. One method is the layered approach. The main advantage of the layered approach is simplicity of construction and debugging. However, the difficulty with the layered approach involves defining the various layer, ambiguity of requirements, and less-efficiency. 
+
+Another approach is a microkernel. This method structures os by removing all nonessential components from the kernel and implementing them as system and user-level programs. The main function of the microkernel is to provide a communication facility between the client program and the various services that are also running by message passing. Unfortunately, microkernels can suffer from performance decreases due to increased system function overhead. 
+
+Perhaps the best current methodology for os design involves using object-oriented programming techniques to create a modular kernel. The kernel has a set of core components and links in additional services either during boot time or during run time. Such a design allows the kernel to provide core services yet also allows certain features to be implemented dynamically.
+
+The overall result resembles a layered system in that each kernel section has defined, protected interfaces; but it is more flexible than a layered system in that any module can call any other module. Furthermore, the approach is like the microkernel  approach in that the primary module has only core functions and knowledge of how tho load and communicate with other modules; but it is more efficient, because modules do not need to invoke message passing in order to communicate. 
+
+(booting)
+On most computer systems, a small piece of code known as the bootstrap program or bootstrap loader locates the kernel, loads it into main memory, and starts its execution.
+
+(interrupt)
+The interrupt-driven nature of an operating system defines that system’s general structure. For each type of interrupt, separate segments of code in the operating system determine what action should be taken.(ISA) A properly designed operating system must ensure that an incorrect program cannot cause other programs to execute incorrectly. 
+ 
+(system call)
+A system call is how a program requests a service from an operating system’s kernel.(Wikipedia) System calls provide an interface to the services made available by an operating system. Application developers design programs according to an application programming interface. The functions that make up an API typically invoke the actual system calls on behalf of the application programmer. One benefit of programming with the API is program portability. And, ease than actual system calls. The caller need know nothing about how the system call is implemented or what it does during execution. Rather, it need only obey the API and understand what the operating system will do as a result of the execution of that system call.
+
+(dual-mode operation)
+In order  to ensure the proper execution of the operating system, we must be able to distinguish between the execution of operating-system code and user-defined code. we need two separate modes of operation: user mode and kernel mode(also called supervisor mode, system mode or privileged mode). A bit, called the mode bit, is added to the hardware of the computer to indicate the current mode: kernel(0) or user(1). When a user application requests a service from the operating system, it must transition from user to kernel mode to fulfil the request.
+
+The dual mode of operation provides us with the means for protecting the operating system form errant users. We accomplish this protection by designating some of the machine instructions that may cause harm as privileged instructions. The hardware allows privileged instructions to be executed only in kernel mode.
