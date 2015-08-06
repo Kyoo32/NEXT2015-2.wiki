@@ -37,3 +37,16 @@ enqueue는 레어에 아이템을 삽입한다. 이때 full인지 확인하고, 
 dequeue는 ++프런트 아이템을 삭제한다. 이때 empty인지 확인하고, empty라면 오류메세지를 보낸다. 아니면 dequeueItem = queue[++front]
 
 - job queue by os not considering priorities  
+
+### linked list
+
+when a sequential mapping is used for ordered lists, operations such as insertion and deletion of arbitrary elements become expensive. So there is a linked list. To access list elements in the correct order, with each element we store the address or location of the next element in that list.
+
+
+ADT
+create
+insertion
+deletion
+
+
+-linked stacks and queues
