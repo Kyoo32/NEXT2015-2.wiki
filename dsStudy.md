@@ -48,5 +48,17 @@ create
 insertion
 deletion
 
-
 -linked stacks and queues
+
+### tree
+
+A tree is a finite set of one or more nodes. 
+node : (1) There is a specially designated node called the root
+       (2) The remaining nodes are partitioned into disjoint sets T0 T1 ...where each of these sets is a tree called the subtrees of the root.
+트리란 계층구조를 가지는 유한한 노드의 집합이다. 계층구조란 부모자식 관계를 가질 수 있는 것이다. 부모는 여러 자식을 가질 수 있지만, 자식은 하나의 부모만 가지는데, 모든 자식 트리를 가지는 부모는 하나이다. 이를 루트라고 한다. 트리는 루트와 서브트리로 이루어진 자료구조라고 할 수 있다. 서브트리로 이루어져있기 때문에, 재귀적인 성질을 가진다.
+
+선형자료구조(스택, 큐)와 차이점은 계층구조를 가진다는 것이다. 계층정책에 따라 변형이 가능하다. 예, 자식하나만, 자식두개만 등등
+
+ADT Operation
+- 생성, 입력, 삭제, 찾기, 순회
+- 입력 정책에 따라 다양한 자료구조를 만들 수 있다. 
