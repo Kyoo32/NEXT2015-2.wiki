@@ -1,4 +1,6 @@
 ### 운영체제 정의와 기능
+[more](http://www.usna.edu/Users/cs/aviv/classes/ic221/s15/lec/11/lec.html) <br>
+
 1.운영체제는 왜 필요한가
 
 컴퓨터 시스템은 하드웨어, 운영체제, 응용 프로그램, 사용자로 구성된다.
