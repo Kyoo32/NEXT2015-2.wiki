@@ -41,35 +41,53 @@
 
 먼저 자주 사용하는 파일 시스템 조작 명령어이다.
 pwd : points working directory
+
 cd : change directory
 
 touch <file> : make file 
+
 nano  <file>
+
 mv <file> <directory/filename> : move or modify
+
 rm <file> : remove
+
 Rmdir : remove a directory / rm -rf 
+
 cat <file> : show the body of file
 
 ls : list up
+
 -l : long
+
 -al : all long  = ll
+
 <file>
+
 |more : show as a page
 
 locate <file> : find where the file is
-file <file> : show the information of the file 
+
+file <file> : show the information of the file
 
 프로세스 관리 명령어
+
 ps : processes processing
+
 kill :  put signal interrupt 
 
 사용자 관리 명령어
+
 sudo : command as manager group
+
 login  : log in
+
 su : command as super user
 
 기타
+
 man : manual of sth
+
 <command> --help : show manual of command
 
 ### 리눅스 개발도구
