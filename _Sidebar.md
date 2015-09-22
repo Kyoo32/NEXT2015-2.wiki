@@ -4,4 +4,7 @@
     * [linux basic](./linux basic)
     * [process/thread/syn basic](./process, thread, synchronization)
     * [file system basic](./file system)
-* [Java](./Java)
+* Java
+    [Introduction to Java](https://thitran.files.wordpress.com/2014/08/prentice-hall-introduction-to-java-programming-comprehensive-8th-edition-jan-2010.pdf)
+    * [Generic]
+    * [Abstract and Interface]
