@@ -1,3 +1,5 @@
+[Study repository](https://github.com/helloheesu/DatastructureStudy/wiki)
+
 ### Time complexity
 
 알고리즘을 만든 후에, 알고리즘 수행시간을 측정해야 한다.
